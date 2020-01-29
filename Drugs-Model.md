@@ -1,3 +1,18 @@
+### getAll
+Method: POST
+body: ...
+http://45.92.95.69:5000/api/drugs/getAll
+
+### delete
+Method: POST
+body: {"_id":""}
+http://45.92.95.69:5000/api/drugs/delete
+
+### update
+Method: POST
+body: {...}
+http://45.92.95.69:5000/api/drugs/update
+
 ### Price
 Method: GET
 params: size=2&page=10
