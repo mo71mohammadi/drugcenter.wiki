@@ -1,6 +1,6 @@
 ### getAll
 Method: POST
-body: ...
+body: {"size":2,"page": 20, ...}
 http://45.92.95.69:5000/api/drugs/getAll
 
 ### delete
