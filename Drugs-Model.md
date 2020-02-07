@@ -18,6 +18,12 @@ http://45.92.95.69:5000/api/drugs/update
 Method: POST
 body: {...}
 http://45.92.95.69:5000/api/drugs/export
+
+### Import
+Method: POST
+headers: {"content-type": "multipart/form-data"}
+file: name: drugs
+http://45.92.95.69:5000/api/drugs/export
 ***
 
 ### Price
