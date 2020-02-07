@@ -8,11 +8,16 @@ Method: POST
 body: {"_id":""}
 http://45.92.95.69:5000/api/drugs/delete
 
-### update
+### Update
 Method: POST
 body: {...}
 http://45.92.95.69:5000/api/drugs/update
 
+
+### Export
+Method: POST
+body: {...}
+http://45.92.95.69:5000/api/drugs/export
 ***
 
 ### Price
