@@ -27,8 +27,8 @@ http://45.92.95.69:5000/api/drugs/export
 ***
 
 ### Price
-Method: GET
-params: size=2&page=10
+Method: POST
+body: {"size":2,"page": 20}
 http://45.92.95.69:5000/api/drugs/price
 
 ### getPrice
