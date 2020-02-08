@@ -45,3 +45,10 @@ http://45.92.95.69:5000/api/drugs/updatePrice
 Method: POST
 body: {"size":2,"page": 20}
 http://45.92.95.69:5000/api/drugs/interaction
+
+
+***
+### ATC
+Method: POST
+body: {"size":2,"page": 20}
+http://45.92.95.69:5000/api/drugs/atc
